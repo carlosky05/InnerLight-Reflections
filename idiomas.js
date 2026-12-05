@@ -21,7 +21,7 @@ const traducciones = {
       "Además del apoyo cognitivo tradicional, como Guía de Movimiento para el Duelo también ofrezco técnicas somáticas que se enfocan en ayudarte a transformar el dolor y la dificultad en paz y propósito mediante el movimiento, la respiración y el sonido.",
 
     serviciosIntro:
-      "A veces nos encontramos con desafíos, complicaciones o cambios, por pequeños o grandes que puedan parecer que pueden hacernos sentir que nosotros, o algún aspecto de nuestra vida, está fuera de equilibrio. Estas situaciones pueden generar emociones como confusión, estrés, sensación de estar “atascado”, ira, ansiedad y/o tristeza. Mi objetivo es acompañarte con presencia y compasión mientras trabajamos juntos para descubrir maneras que te ayuden a comprender estas emociones y encontrar mayor equilibrio en medio de la situación en la que te encuentras.",
+    "Además del apoyo emocional individual, también ofrezco talleres en grupo. Los talleres pueden realizarse como una experiencia única o como un ciclo de varios días, y se adaptan a los objetivos y áreas de interés de quienes participan. Entre las áreas de trabajo puede haber ejercicios somáticos para liberar las emociones retenidas en el cuerpo, aumentar la conexión interior y favorecer la regulación emocional, así como actividades de arte expresivo para explorar el duelo, la autoestima y los conflictos internos. Si te interesa algún taller o tienes preguntas sobre los talleres actuales o futuros, me encantaría saber de ti.",  
     serviciosTitulo: 
       "Áreas de Enfoque",
     serv1: "Transiciones de vida",
@@ -30,6 +30,7 @@ const traducciones = {
     serv4: "Crianza",
     serv5: "Sobrecarga del cuidador",
     serv6: "Regulación emocional",
+    serv7: "Talleres",
 
     faqTitulo: "Preguntas Frecuentes",
     faq1Q: "¿La terapia es 100 % online?",
@@ -63,8 +64,7 @@ const traducciones = {
       "Además del apoyo cognitivo tradicional, como Guía de Movimiento para el Duelo también ofrezco técnicas somáticas que se enfocan en ayudarte a transformar el dolor y la dificultad en paz y propósito mediante el movimiento, la respiración y el sonido.",
 
     usaServiciosIntro:
-      "A veces nos enfrentamos a desafíos, complicaciones o cambios, por pequeños o grandes que puedan parecer que pueden hacernos sentir que nosotros, o algún aspecto de nuestra vida, está fuera de equilibrio. Estas situaciones pueden generar emociones como confusión, estrés, sensación de estar “atascado”, ira, ansiedad y/o tristeza. Mi objetivo es acompañarte con presencia y compasión mientras trabajamos juntos para descubrir maneras que te ayuden a comprender estas emociones y encontrar mayor equilibrio en medio de la situación en la que te encuentras.",
-
+      "Encontrar al supervisor adecuado no siempre es fácil. Es fundamental que, durante tu etapa de crecimiento clínico y personal, cuentes con la persona indicada, alguien con quien puedas mostrarte vulnerable y sentirte a salvo mientras desarrollas y perfeccionas tus habilidades clínicas. Ofrezco supervisión clínica a distancia a LCSWA (trabajadores sociales clínicos asociados con licencia) de Carolina del Norte que busquen a alguien con un enfoque compasivo y clínico, que además preste especial atención a su bienestar individual. Si estás buscando supervisión o tienes alguna pregunta, me encantaría saber de ti.",
     usaAreasTitulo: "Áreas de Enfoque",
     usaArea1: "Ansiedad",
     usaArea2: "Depresión",
@@ -78,10 +78,11 @@ const traducciones = {
     usaMetodo1: "Basado en el apego",
     usaMetodo2: "Duelo",
     usaMetodo3: "Somático",
-    usaMetodo4: "Feminista",
+    usaMetodo4: "IFS (Sistemas Familiares Internos)",
     usaMetodo5: "Mindfulness",
     usaMetodo6: "Psicología Positiva",
     usaMetodo7: "Basado en fortalezas",
+    usaMetodo8: "Supervisión clínica",
 
     usaFaqTitulo: "Preguntas Frecuentes",
     usaFaq1Q: "¿La terapia es 100% online?",
@@ -122,7 +123,7 @@ const traducciones = {
       "In addition to traditional cognitive support, as a Grief Movement Guide I also offer somatic techniques that focus on empowering you to transform pain and struggle into peace and purpose using movement, breath and sound.",
 
     serviciosIntro:
-      "Sometimes we are faced with challenges, complications or changes, no matter how minor or major they may feel or seem, that can cause us to feel as if we, or something in our life, is out of balance. These situations can lead to feelings such as confusion, stress, feeling “stuck”, anger, anxiety and/or sadness.  My goal is to accompany you with presence and compassion as we work together to uncover ways to help you understand these feelings and find more balance amidst the situation you are in.",
+      "In addition to individual emotional support, I also offer workshops in a group setting. Workshops can be offered as a one time experience or a several day series, and are tailored to the goals and areas of focus of those who attend. Areas of focus can include somatic exercises to release emotions held in the body, increase inner connection, and emotional regulation; and expressive art activities to explore grief, self-esteem, and inner conflict. If you’re interested in a workshop and/or have questions about current or future worships, I would love to hear from you.",
     serviciosTitulo: "Areas of Focus",
     serv1: "Life transitions",
     serv2: "Family or relationship stress",
@@ -130,6 +131,7 @@ const traducciones = {
     serv4: "Parenting",
     serv5: "Caregiver strain",
     serv6: "Emotional regulation",
+    serv7: "Workshops",
 
     faqTitulo: "Frequently Asked Questions",
     faq1Q: "Is therapy 100% online?",
@@ -163,7 +165,7 @@ const traducciones = {
       "In addition to traditional cognitive support, as a Grief Movement Guide I also offer somatic techniques that focus on empowering you to transform pain and struggle into peace and purpose using movement, breath and sound.",
 
     usaServiciosIntro:
-      "Sometimes we are faced with challenges, complications or changes, no matter how minor or major they may feel or seem, that can cause us to feel as if we, or something in our life, is out of balance. These situations can lead to feelings such as confusion, stress, feeling “stuck”, anger, anxiety and/or sadness.  My goal is to accompany you with presence and compassion as we work together to uncover ways to help you understand these feelings and find more balance amidst the situation you are in.",
+      "Finding the right supervisor is not always easy. It’s critical that during your time of clinical and personal growth you have the right person you can feel vulnerable and safe with while also building and fine-tuning your clinical skills. I offer clinical supervision remotely to LCSWAs in NC that are looking for someone with a compassionate and clinical approach while also paying special attention to your individual well-being. If you are looking for a supervisor and/or have any questions, I would love to hear from you.",
 
     usaAreasTitulo: "Areas of Focus",
     usaArea1: "Anxiety",
@@ -178,10 +180,11 @@ const traducciones = {
     usaMetodo1: "Attachment-based",
     usaMetodo2: "Grief",
     usaMetodo3: "Somatic",
-    usaMetodo4: "Feminist",
+    usaMetodo4: "IFS (Internal Family Systems)",
     usaMetodo5: "Mindfulness",
     usaMetodo6: "Positive Psychology",
     usaMetodo7: "Strengths-based",
+    usaMetodo8: "Clinical Supervision",
 
     usaFaqTitulo: "Frequently Asked Questions",
     usaFaq1Q: "Is therapy 100% online?",
