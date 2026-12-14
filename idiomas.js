@@ -44,7 +44,7 @@ const traducciones = {
 
     faqTitulo: "Preguntas Frecuentes",
     faq1Q: "¿La terapia es 100 % online?",
-    faq1A: "Ofrezco sesiones presenciales en el centro de Granada y sesiones virtuales en línea para cualquier persona que se encuentre en España.",
+    faq1A: "Ofrezco sesiones presenciales en el centro de Granada y sesiones online para cualquier persona que se encuentre en España.",
     faq2Q: "¿Cuánto cuesta una sesión?",
     faq2A: "Cobro 60€ por sesión.",
 
@@ -68,7 +68,9 @@ const traducciones = {
 
     usaMisionTitulo: "Nuestra Misión",
     usaMisionTexto:
-      "Nuestra misión es ofrecer terapia por telesalud con compasión, ayudando a nuestros clientes a sanar a través del duelo, el estrés y las etapas más difíciles de la vida. Cada persona es recibida con calidez, dignidad y paciencia, especialmente en momentos de duelo y crisis. Honramos la conexión entre mente y cuerpo a través de terapias experienciales, somáticas, basadas en mindfulness y centradas en el duelo.",
+      "Nuestra misión es ofrecer terapia online con compasión, ayudando a nuestros clientes a sanar a través del duelo, el estrés y las etapas más difíciles de la vida. Cada persona es recibida con calidez, dignidad y paciencia, especialmente en momentos de duelo y crisis. Honramos la conexión entre mente y cuerpo a través de terapias experienciales, somáticas, basadas en mindfulness y centradas en el duelo.",
+    usaMisionTexto2:
+      "InnerLight Reflections es una corporación sin ánimo de lucro de Carolina del Norte que ofrece terapia online asequible a personas adultas de todo el estado que no pueden costear el precio completo de la atención.",
 
     usaJuntaTitulo: "Junta Directiva",
     usaJuntaCargo1: "Presidenta, Fundadora y Directora Ejecutiva",
@@ -202,6 +204,8 @@ const traducciones = {
     usaMisionTitulo: "Our Mission",
     usaMisionTexto:
       "Our mission is to provide compassionate telehealth therapy, helping clients heal through grief, stress, and life’s hardest seasons. Every person is met with warmth, dignity, and patience, especially in grief and crisis. We honor the connection between mind and body through experiential therapies, somatic, mindfulness-based, and grief-informed care.",
+    usaMisionTexto2:
+      "InnerLight Reflections is a North Carolina nonprofit corporation that provides affordable telehealth therapy to adults across the state who cannot afford the full cost of care.",
 
     usaJuntaTitulo: "Board Members",
     usaJuntaCargo1: "President, Founder, & Executive Director",
