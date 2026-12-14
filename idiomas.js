@@ -20,9 +20,19 @@ const traducciones = {
     bienvenidaP2:
       "Además del apoyo cognitivo tradicional, como Guía de Movimiento para el Duelo también ofrezco técnicas somáticas que se enfocan en ayudarte a transformar el dolor y la dificultad en paz y propósito mediante el movimiento, la respiración y el sonido.",
 
+    navSubApoyo: "Apoyo Emocional",
+    navSubTalleres: "Talleres",
+
     serviciosIntro:
-    "Además del apoyo emocional individual, también ofrezco talleres en grupo. Los talleres pueden realizarse como una experiencia única o como un ciclo de varios días, y se adaptan a los objetivos y áreas de interés de quienes participan. Entre las áreas de trabajo puede haber ejercicios somáticos para liberar las emociones retenidas en el cuerpo, aumentar la conexión interior y favorecer la regulación emocional, así como actividades de arte expresivo para explorar el duelo, la autoestima y los conflictos internos. Si te interesa algún taller o tienes preguntas sobre los talleres actuales o futuros, me encantaría saber de ti.",  
-    serviciosTitulo: 
+      "A veces nos encontramos con desafíos, complicaciones o cambios —por pequeños o grandes que puedan parecer o sentirse— que pueden hacernos sentir que nosotros, o algún aspecto de nuestra vida, está fuera de equilibrio. Estas situaciones pueden generar emociones como confusión, estrés, sensación de estar “atascado”, ira, ansiedad y/o tristeza. Mi objetivo es acompañarte con presencia y compasión mientras trabajamos juntos para descubrir maneras que te ayuden a comprender estas emociones y encontrar mayor equilibrio en medio de la situación en la que te encuentras.",
+
+    talleresTitulo: "Talleres",
+    talleresP1:
+      "Además del apoyo emocional individual, también ofrezco talleres en grupo. Los talleres pueden realizarse como una experiencia única o como un ciclo de varios días, y se adaptan a los objetivos y áreas de interés de quienes participan. Entre las áreas de trabajo puede haber ejercicios somáticos para liberar las emociones retenidas en el cuerpo, aumentar la conexión interior y favorecer la regulación emocional, así como actividades de arte expresivo para explorar el duelo, la autoestima y los conflictos internos.",
+    talleresP2:
+      "Si te interesa algún taller o tienes preguntas sobre los talleres actuales o futuros, me encantaría saber de ti.",
+
+    serviciosTitulo:
       "Áreas de Enfoque",
     serv1: "Transiciones de vida",
     serv2: "Estrés familiar o de pareja",
@@ -51,6 +61,21 @@ const traducciones = {
     usaPreguntas: "Preguntas Frecuentes",
     usaComienzo: "Comienza ahora",
 
+    usaNavAbout: "Sobre Nosotros",
+    usaNavMision: "Nuestra Misión",
+    usaNavTerapeutas: "Terapeutas",
+    usaNavJunta: "Junta Directiva",
+
+    usaMisionTitulo: "Nuestra Misión",
+    usaMisionTexto:
+      "Nuestra misión es ofrecer terapia por telesalud con compasión, ayudando a nuestros clientes a sanar a través del duelo, el estrés y las etapas más difíciles de la vida. Cada persona es recibida con calidez, dignidad y paciencia, especialmente en momentos de duelo y crisis. Honramos la conexión entre mente y cuerpo a través de terapias experienciales, somáticas, basadas en mindfulness y centradas en el duelo.",
+
+    usaJuntaTitulo: "Junta Directiva",
+    usaJuntaCargo1: "Presidenta, Fundadora y Directora Ejecutiva",
+    usaJuntaCargo2: "Secretaría, Dirección Independiente",
+    usaJuntaCargo3: "Tesorería, Dirección Independiente",
+    usaJuntaCargo4: "Dirección Independiente",
+
     usaHeroTitulo: "InnerLight Reflections",
     usaHeroFrase: "“Incluso en nuestros momentos más difíciles, aún hay una luz que brilla dentro de nosotros.”",
     usaHeroBoton: "Ponte en contacto",
@@ -63,8 +88,16 @@ const traducciones = {
     usaBienvenidaP2:
       "Además del apoyo cognitivo tradicional, como Guía de Movimiento para el Duelo también ofrezco técnicas somáticas que se enfocan en ayudarte a transformar el dolor y la dificultad en paz y propósito mediante el movimiento, la respiración y el sonido.",
 
+    usaNavSalud: "Servicios de Salud Mental",
+    usaNavSupervision: "Supervisión Clínica",
+
     usaServiciosIntro:
+      "A veces nos encontramos con desafíos, complicaciones o cambios —por pequeños o grandes que puedan parecer o sentirse— que pueden hacernos sentir que nosotros, o algún aspecto de nuestra vida, está fuera de equilibrio. Estas situaciones pueden generar emociones como confusión, estrés, sensación de estar “atascado”, ira, ansiedad y/o tristeza. Mi objetivo es acompañarte con presencia y compasión mientras trabajamos juntos para descubrir maneras que te ayuden a comprender estas emociones y encontrar mayor equilibrio en medio de la situación en la que te encuentras.",
+
+    usaSupervisionTitulo: "Supervisión Clínica",
+    usaSupervisionTexto:
       "Encontrar al supervisor adecuado no siempre es fácil. Es fundamental que, durante tu etapa de crecimiento clínico y personal, cuentes con la persona indicada, alguien con quien puedas mostrarte vulnerable y sentirte a salvo mientras desarrollas y perfeccionas tus habilidades clínicas. Ofrezco supervisión clínica a distancia a LCSWA (trabajadores sociales clínicos asociados con licencia) de Carolina del Norte que busquen a alguien con un enfoque compasivo y clínico, que además preste especial atención a su bienestar individual. Si estás buscando supervisión o tienes alguna pregunta, me encantaría saber de ti.",
+
     usaAreasTitulo: "Áreas de Enfoque",
     usaArea1: "Ansiedad",
     usaArea2: "Depresión",
@@ -122,8 +155,17 @@ const traducciones = {
     bienvenidaP2:
       "In addition to traditional cognitive support, as a Grief Movement Guide I also offer somatic techniques that focus on empowering you to transform pain and struggle into peace and purpose using movement, breath and sound.",
 
+    navSubApoyo: "Emotional Support",
+    navSubTalleres: "Workshops",
+
     serviciosIntro:
-      "In addition to individual emotional support, I also offer workshops in a group setting. Workshops can be offered as a one time experience or a several day series, and are tailored to the goals and areas of focus of those who attend. Areas of focus can include somatic exercises to release emotions held in the body, increase inner connection, and emotional regulation; and expressive art activities to explore grief, self-esteem, and inner conflict. If you’re interested in a workshop and/or have questions about current or future worships, I would love to hear from you.",
+      "Sometimes we are faced with challenges, complications or changes, no matter how minor or major they may feel or seem, that can cause us to feel as if we, or something in our life, is out of balance. These situations can lead to feelings such as confusion, stress, feeling “stuck”, anger, anxiety and/or sadness. My goal is to accompany you with presence and compassion as we work together to uncover ways to help you understand these feelings and find more balance amidst the situation you are in.",
+
+    talleresTitulo: "Workshops",
+    talleresP1:
+      "In addition to individual emotional support, I also offer workshops in a group setting. Workshops can be offered as a one time experience or a several day series, and are tailored to the goals and areas of focus of those who attend. Areas of focus can include somatic exercises to release emotions held in the body, increase inner connection, and emotional regulation; and expressive art activities to explore grief, self-esteem, and inner conflict.",
+    talleresP2:
+      "If you’re interested in a workshop and/or have questions about current or future workshops, I would love to hear from you.",
     serviciosTitulo: "Areas of Focus",
     serv1: "Life transitions",
     serv2: "Family or relationship stress",
@@ -152,6 +194,21 @@ const traducciones = {
     usaPreguntas: "FAQ",
     usaComienzo: "Start now",
 
+    usaNavAbout: "About Us",
+    usaNavMision: "Our Mission",
+    usaNavTerapeutas: "Therapists",
+    usaNavJunta: "Board Members",
+
+    usaMisionTitulo: "Our Mission",
+    usaMisionTexto:
+      "Our mission is to provide compassionate telehealth therapy, helping clients heal through grief, stress, and life’s hardest seasons. Every person is met with warmth, dignity, and patience, especially in grief and crisis. We honor the connection between mind and body through experiential therapies, somatic, mindfulness-based, and grief-informed care.",
+
+    usaJuntaTitulo: "Board Members",
+    usaJuntaCargo1: "President, Founder, & Executive Director",
+    usaJuntaCargo2: "Secretary, Independent Director",
+    usaJuntaCargo3: "Treasurer, Independent Director",
+    usaJuntaCargo4: "Independent Director",
+
     usaHeroTitulo: "InnerLight Reflections",
     usaHeroFrase: "“Even in our most difficult moments, there is still a light that shines inside us.”",
     usaHeroBoton: "Get in touch",
@@ -164,7 +221,14 @@ const traducciones = {
     usaBienvenidaP2:
       "In addition to traditional cognitive support, as a Grief Movement Guide I also offer somatic techniques that focus on empowering you to transform pain and struggle into peace and purpose using movement, breath and sound.",
 
+    usaNavSalud: "Mental Health Services",
+    usaNavSupervision: "Clinical Supervision",
+
     usaServiciosIntro:
+      "Sometimes we are faced with challenges, complications or changes, no matter how minor or major they may feel or seem, that can cause us to feel as if we, or something in our life, is out of balance. These situations can lead to feelings such as confusion, stress, feeling “stuck”, anger, anxiety and/or sadness. My goal is to accompany you with presence and compassion as we work together to uncover ways to help you understand these feelings and find more balance amidst the situation you are in.",
+
+    usaSupervisionTitulo: "Clinical Supervision",
+    usaSupervisionTexto:
       "Finding the right supervisor is not always easy. It’s critical that during your time of clinical and personal growth you have the right person you can feel vulnerable and safe with while also building and fine-tuning your clinical skills. I offer clinical supervision remotely to LCSWAs in NC that are looking for someone with a compassionate and clinical approach while also paying special attention to your individual well-being. If you are looking for a supervisor and/or have any questions, I would love to hear from you.",
 
     usaAreasTitulo: "Areas of Focus",

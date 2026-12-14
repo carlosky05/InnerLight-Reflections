@@ -35,3 +35,32 @@ document.addEventListener("DOMContentLoaded", () => {
   header.querySelectorAll(".menu-panel a").forEach(a => a.addEventListener("click", () => abrir(false)));
   window.matchMedia("(min-width: 1181px)").addEventListener("change", e => { if (e.matches) abrir(false); });
 });
+
+
+/* ---------- Submenú "About Us" ---------- */
+document.addEventListener("DOMContentLoaded", () => {
+  const menus = document.querySelectorAll(".dropdown");
+  if (!menus.length) return;
+
+  function cerrar(menu) {
+    menu.classList.remove("abierto");
+    menu.querySelector(".dropdown-toggle")?.setAttribute("aria-expanded", "false");
+  }
+
+  menus.forEach(menu => {
+    const boton = menu.querySelector(".dropdown-toggle");
+    boton?.addEventListener("click", e => {
+      e.stopPropagation();
+      const abierto = !menu.classList.contains("abierto");
+      menus.forEach(cerrar);
+      menu.classList.toggle("abierto", abierto);
+      boton.setAttribute("aria-expanded", abierto ? "true" : "false");
+    });
+  });
+
+  // Cerrar al pulsar fuera o con Escape
+  document.addEventListener("click", e => {
+    menus.forEach(menu => { if (!menu.contains(e.target)) cerrar(menu); });
+  });
+  document.addEventListener("keydown", e => { if (e.key === "Escape") menus.forEach(cerrar); });
+});

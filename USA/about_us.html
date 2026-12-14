@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>About Us - InnerLight Reflections</title>
+  <title>Therapists - InnerLight Reflections</title>
 
   <link rel="icon" type="image/png" href="../img/Logo_kristine.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -33,8 +33,21 @@
     <div class="menu-panel" id="menu-panel">
       <nav class="nav nav-left">
       <a href="home.html" data-key="navInicio">Home</a>
-      <a href="services.html" data-key="navServ">Services</a>
-      <a href="about_us.html" aria-current="page" data-key="navEquipo">About Us</a>
+      <div class="dropdown">
+        <button type="button" class="dropdown-toggle" aria-expanded="false" aria-controls="submenu-servicios" data-key="navServ">Services</button>
+        <div class="dropdown-menu" id="submenu-servicios">
+          <a href="services.html" data-key="usaNavSalud">Mental Health Services</a>
+          <a href="supervision.html" data-key="usaNavSupervision">Clinical Supervision</a>
+        </div>
+      </div>
+      <div class="dropdown">
+        <button type="button" class="dropdown-toggle activo" aria-expanded="false" aria-controls="submenu-about" data-key="usaNavAbout">About Us</button>
+        <div class="dropdown-menu" id="submenu-about">
+          <a href="mission.html" data-key="usaNavMision">Our Mission</a>
+          <a href="about_us.html" aria-current="page" data-key="usaNavTerapeutas">Therapists</a>
+          <a href="board.html" data-key="usaNavJunta">Board Members</a>
+        </div>
+      </div>
     </nav>
 
       <nav class="nav nav-right">

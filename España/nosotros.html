@@ -33,7 +33,13 @@
     <div class="menu-panel" id="menu-panel">
       <nav class="nav nav-left">
       <a href="index.html" data-key="navInicio">Inicio</a>
-      <a href="servicios.html" data-key="navServ">Servicios</a>
+      <div class="dropdown">
+        <button type="button" class="dropdown-toggle" aria-expanded="false" aria-controls="submenu-servicios" data-key="navServ">Servicios</button>
+        <div class="dropdown-menu" id="submenu-servicios">
+          <a href="servicios.html" data-key="navSubApoyo">Apoyo Emocional</a>
+          <a href="talleres.html" data-key="navSubTalleres">Talleres</a>
+        </div>
+      </div>
       <a href="nosotros.html" aria-current="page" data-key="navEquipo">Nuestro Equipo</a>
     </nav>
 

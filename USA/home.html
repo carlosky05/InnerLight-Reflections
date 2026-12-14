@@ -33,8 +33,21 @@
     <div class="menu-panel" id="menu-panel">
       <nav class="nav nav-left">
       <a href="home.html" aria-current="page" data-key="navInicio">Home</a>
-      <a href="services.html" data-key="navServ">Services</a>
-      <a href="about_us.html" data-key="navEquipo">About Us</a>
+      <div class="dropdown">
+        <button type="button" class="dropdown-toggle" aria-expanded="false" aria-controls="submenu-servicios" data-key="navServ">Services</button>
+        <div class="dropdown-menu" id="submenu-servicios">
+          <a href="services.html" data-key="usaNavSalud">Mental Health Services</a>
+          <a href="supervision.html" data-key="usaNavSupervision">Clinical Supervision</a>
+        </div>
+      </div>
+      <div class="dropdown">
+        <button type="button" class="dropdown-toggle" aria-expanded="false" aria-controls="submenu-about" data-key="usaNavAbout">About Us</button>
+        <div class="dropdown-menu" id="submenu-about">
+          <a href="mission.html" data-key="usaNavMision">Our Mission</a>
+          <a href="about_us.html" data-key="usaNavTerapeutas">Therapists</a>
+          <a href="board.html" data-key="usaNavJunta">Board Members</a>
+        </div>
+      </div>
     </nav>
 
       <nav class="nav nav-right">
@@ -48,7 +61,7 @@
 </header>
 
 <!-- Hero -->
-<section class="hero-banner" style="background-image: url('../img/fondo11.jpeg');">
+<section class="hero-banner" style="background-image: url('../img/fondo5.jpg');">
   <div class="container">
     <h1 data-key="usaHeroTitulo">InnerLight Reflections</h1>
     <p class="frase" data-key="usaHeroFrase">“Even in our most difficult moments, there is still a light that shines inside us.”</p>

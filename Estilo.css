@@ -126,6 +126,130 @@ h2 { font-size: clamp(1.9rem, 3.5vw, 2.6rem); }
 .nav-menu a:not(.btn):hover { color: var(--olive); border-color: var(--olive); }
 .nav a[aria-current="page"]:not(.btn) { border-color: var(--teal); }
 
+/* ============ SUBMENÚ "ABOUT US" ============ */
+.dropdown { position: relative; }
+.dropdown-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  background: none;
+  border: none;
+  border-bottom: 2px solid transparent;
+  padding: 0 0 2px;
+  color: var(--teal);
+  font: 400 1.1rem var(--sans);
+  line-height: inherit;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+/* Flecha (va en CSS para que la traducción no la borre) */
+.dropdown-toggle::after {
+  content: '';
+  width: 0.45em;
+  height: 0.45em;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: translateY(-25%) rotate(45deg);
+  transition: transform 0.25s ease;
+}
+.dropdown.abierto .dropdown-toggle::after { transform: translateY(20%) rotate(-135deg); }
+.dropdown-toggle:hover { color: var(--olive); border-color: var(--olive); }
+.dropdown-toggle.activo { border-color: var(--teal); }
+
+.dropdown-menu {
+  position: absolute;
+  top: calc(100% + 0.75rem);
+  left: 50%;
+  transform: translate(-50%, 8px);
+  min-width: 210px;
+  display: flex;
+  flex-direction: column;
+  padding: 0.5rem;
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.12);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.2s ease, transform 0.2s ease, visibility 0s linear 0.2s;
+  z-index: 60;
+}
+/* Puente invisible para que el ratón no "pierda" el menú al bajar */
+.dropdown-menu::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: -0.75rem;
+  height: 0.75rem;
+}
+.dropdown.abierto .dropdown-menu {
+  opacity: 1;
+  visibility: visible;
+  transform: translate(-50%, 0);
+  transition: opacity 0.2s ease, transform 0.2s ease, visibility 0s;
+}
+@media (min-width: 1181px) and (hover: hover) {
+  .dropdown:hover .dropdown-menu,
+  .dropdown:focus-within .dropdown-menu {
+    opacity: 1;
+    visibility: visible;
+    transform: translate(-50%, 0);
+    transition: opacity 0.2s ease, transform 0.2s ease, visibility 0s;
+  }
+}
+.nav .dropdown-menu a:not(.btn) {
+  padding: 0.6rem 1rem;
+  border-bottom: 0;
+  border-radius: 10px;
+  font-size: 1rem;
+  white-space: nowrap;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+.nav .dropdown-menu a:not(.btn):hover { background: var(--mist); color: var(--olive); }
+.nav .dropdown-menu a[aria-current="page"]:not(.btn) { background: var(--mist); font-weight: 500; }
+
+/* ============ MISIÓN ============ */
+.mision { padding: clamp(3.5rem, 8vw, 6rem) 0; }
+.mision-texto {
+  max-width: 62ch;
+  margin: 0 auto;
+  padding-top: 1.75rem;
+  border-top: 3px solid var(--gold);
+  text-align: center;
+  font-size: clamp(1.05rem, 2vw, 1.25rem);
+  font-weight: 300;
+  color: var(--muted);
+}
+.mision-texto p + p { margin-top: 1.1rem; }
+.mision-cta { text-align: center; margin-top: 2.25rem; }
+
+/* ============ JUNTA DIRECTIVA ============ */
+.junta { background: var(--mist); padding: clamp(3.5rem, 8vw, 6rem) 0; }
+.junta-grid {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+  max-width: 960px;
+  margin: 0 auto;
+}
+.junta-card {
+  background: #fff;
+  border-radius: 16px;
+  border-top: 3px solid var(--gold);
+  padding: 1.75rem 1.5rem;
+  text-align: center;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.05);
+}
+.junta-card h3 {
+  font-size: 1.2rem;
+  font-weight: 500;
+  color: var(--ink);
+  margin-bottom: 0.5rem;
+}
+.junta-card p { color: var(--olive); font-size: 0.98rem; }
+
 /* ============ HERO ============ */
 .hero {
   text-align: center;
@@ -543,6 +667,41 @@ footer {
   .menu-panel .nav a, .menu-panel .nav .btn { white-space: normal; }
   .menu-panel .btn-idioma { align-self: flex-start; margin: 1.25rem 0 0.75rem; }
   .menu-panel .nav .btn { text-align: center; margin-top: 0.5rem; }
+
+  /* Submenú "About Us" dentro del panel: se despliega hacia abajo */
+  .menu-panel .dropdown-toggle {
+    width: 100%;
+    justify-content: space-between;
+    padding: 0.85rem 0;
+    border-bottom: 1px solid var(--line);
+    font-size: 1.15rem;
+    text-align: left;
+    white-space: normal;
+  }
+  .menu-panel .dropdown-toggle.activo { border-bottom-color: var(--teal); }
+  .menu-panel .dropdown .dropdown-menu {
+    position: static;
+    display: none;
+    min-width: 0;
+    padding: 0 0 0 1rem;
+    border-radius: 0;
+    box-shadow: none;
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+    transition: none;
+  }
+  .menu-panel .dropdown.abierto .dropdown-menu { display: flex; }
+  .menu-panel .dropdown-menu::before { display: none; }
+  .menu-panel .nav .dropdown-menu a:not(.btn) {
+    padding: 0.7rem 0;
+    border-radius: 0;
+    border-bottom: 1px solid var(--line);
+    font-size: 1.05rem;
+    white-space: normal;
+  }
+  .menu-panel .nav .dropdown-menu a:not(.btn):hover,
+  .menu-panel .nav .dropdown-menu a[aria-current="page"]:not(.btn) { background: none; }
 
   /* Fondo oscuro detrás del panel */
   .menu-overlay {
